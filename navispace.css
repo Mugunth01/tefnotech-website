@@ -238,23 +238,78 @@
 .tt-honey{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;margin:0}
 .ns-number{width:auto;min-width:44px;padding:0 10px}
 
-/* Services (home) */
-.tt-services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.tt-service-featured{grid-column:span 2;background:linear-gradient(135deg,#ffffff 0%,#faf6f0 100%)}
-.tt-service-featured h3{font-size:22px}
-.tt-service-featured .tt-service-list{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
-.tt-service-featured .ns-btn{margin-top:22px}
-.tt-service-list{list-style:none;padding:0;margin:18px 0 0}
-.tt-service-list li{font-size:13px;font-weight:600;color:#223233;padding:9px 0;border-top:1px solid var(--line)}
-.tt-service-list li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#a47843;margin-right:10px;vertical-align:middle}
-.tt-proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-radius:18px;overflow:hidden;background:#141d1e}
-.tt-proof div{padding:30px 28px;border-left:1px solid rgba(255,255,255,.08)}
-.tt-proof div:first-child{border-left:0}
-.tt-proof strong{display:block;font-family:"Cinzel",Georgia,serif;font-size:34px;color:#cba97f;margin-bottom:6px}
-.tt-proof span{color:#d3cdc2;font-size:14px}
-@media(max-width:1050px){.tt-services-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.tt-services-grid,.tt-proof,.tt-service-featured .tt-service-list{grid-template-columns:1fr}.tt-service-featured{grid-column:auto}.tt-proof div{border-left:0;border-top:1px solid rgba(255,255,255,.08)}.tt-proof div:first-child{border-top:0}}
-
 /* NaviSpace demo video */
 .ns-demo-video{max-width:1040px;margin:0 auto;border-radius:22px;overflow:hidden;background:#0e1415;box-shadow:var(--shadow)}
 .ns-demo-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0e1415}
+
+/* Home: featured product */
+#navispace .ns-map-showcase{margin-bottom:0}
+.ns-map-copy .tt-btn-outline{border:1px solid #cdbfa9;color:var(--ink);background:#fff}
+.ns-map-copy .tt-btn-outline:hover{border-color:#a47843;color:#a47843}
+
+/* Home: service pillars (one card system, one illustration style) */
+.tt-svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.tt-svc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.tt-svc:hover{border-color:#d9c7ac;box-shadow:0 18px 45px rgba(21,31,32,.08)}
+.tt-svc-art{background:#f6f1ea;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.tt-svc-art svg{width:100%;height:100%;display:block}
+.tt-svc-body{position:relative;display:flex;flex-direction:column;flex:1;padding:24px}
+.tt-svc-body .tt-num{font-size:18px;margin-bottom:8px}
+.tt-svc h3{font-size:18px;margin:0 0 8px;color:#223233}
+.tt-svc p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+.tt-svc-tag{position:absolute;top:22px;right:22px;font-size:11px;font-weight:700;color:#a47843;background:#f6efe5;border-radius:999px;padding:5px 10px}
+.tt-svc-link{margin-top:auto;padding-top:18px;font-size:14px;font-weight:800;color:#a47843}
+.tt-svc-link:hover{color:#8a6334;text-decoration:underline}
+.tt-service-list{list-style:none;padding:0;margin:16px 0 0}
+.tt-service-list li{font-size:13px;font-weight:600;color:#223233;padding:9px 0;border-top:1px solid var(--line)}
+.tt-service-list li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#a47843;margin-right:10px;vertical-align:middle}
+
+/* Home: recent work */
+.tt-work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.tt-work{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.tt-work-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;background:#223233;border-radius:999px;padding:5px 11px;margin-bottom:16px}
+.tt-work h3{font-size:17px;margin:0 0 8px;color:#223233}
+.tt-work p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+
+/* Home: process */
+.tt-flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:none}
+.tt-flow li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.tt-flow span{display:inline-flex;width:38px;height:38px;border-radius:10px;align-items:center;justify-content:center;background:#f6efe5;color:#a47843;font-weight:800;font-size:13px;margin-bottom:14px}
+.tt-flow h3{font-size:16px;margin:0 0 6px;color:#223233}
+.tt-flow p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+
+/* Contact form select */
+.tt-form select{font:inherit;font-size:15px;font-weight:400;padding:13px 14px;border:1px solid #ddd5c9;border-radius:10px;background:#fdfcfa;color:var(--ink)}
+.tt-form select:focus{outline:2px solid #a47843;outline-offset:0;border-color:transparent}
+.tt-form label small{font-weight:500;color:var(--muted)}
+
+/* WhatsApp button (mobile) */
+.tt-wa-float{display:none}
+@media(max-width:760px){
+ .tt-wa-float{display:inline-flex;align-items:center;gap:8px;position:fixed;right:16px;bottom:16px;z-index:60;background:#1f8f4e;color:#fff;font-size:14px;font-weight:700;padding:12px 16px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+ .tt-wa-float svg{width:20px;height:20px}
+}
+
+@media(max-width:1100px){.tt-svc-grid,.tt-work-grid{grid-template-columns:1fr 1fr}.tt-flow{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.tt-svc-grid,.tt-work-grid,.tt-flow{grid-template-columns:1fr}.ns-industry-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.ns-industry-grid{grid-template-columns:1fr}}
+
+/* Services page */
+.tt-page-hero{background:#141d1e;color:#fff;padding:96px 0 80px}
+.tt-page-hero h1{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-.04em;margin:0 0 18px;max-width:780px}
+.tt-page-hero p:not(.ns-kicker){color:#d3cdc2;font-size:17px;line-height:1.75;max-width:640px;margin:0}
+.tt-pillar{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.tt-pillar-art{background:#f6f1ea;border:1px solid var(--line);border-radius:20px;aspect-ratio:16/9;overflow:hidden;position:sticky;top:96px}
+.tt-pillar-art svg{width:100%;height:100%;display:block}
+.tt-pillar h2{font-size:clamp(28px,3.2vw,42px);line-height:1.12;letter-spacing:-.03em;margin:0 0 16px}
+.tt-pillar>div>p{color:var(--muted);line-height:1.75;font-size:15px;margin:0 0 24px}
+.tt-pillar h3{font-size:15px;margin:26px 0 10px;color:#223233}
+.tt-caps{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:0;margin:0}
+.tt-caps li{font-size:14px;font-weight:600;color:#223233;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px}
+.tt-faq details{border-top:1px solid var(--line);padding:14px 0}
+.tt-faq details:last-child{border-bottom:1px solid var(--line)}
+.tt-faq summary{cursor:pointer;font-weight:700;font-size:15px;color:#223233}
+.tt-faq details p{color:var(--muted);font-size:14px;line-height:1.7;margin:10px 0 0}
+.tt-pillar .ns-actions{margin:28px 0 0}
+@media(max-width:900px){.tt-pillar{grid-template-columns:1fr;gap:28px}.tt-pillar-art{position:static}.tt-caps{grid-template-columns:1fr}}
+.tt-inline-link{color:#cba97f;text-decoration:underline}
