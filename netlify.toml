@@ -1,0 +1,17 @@
+# Static site: no build step. Netlify publishes this folder as-is.
+[build]
+  publish = "."
+  command = ""
+
+# Keep the project notes out of the public site
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/CHECKLIST.md"
+  to = "/404.html"
+  status = 404
+  force = true
