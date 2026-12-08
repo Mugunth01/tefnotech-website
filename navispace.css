@@ -645,3 +645,7 @@ a.tt-value:hover{border-color:#d9c7ac}
 .tt-glass{animation:tt-float 7s ease-in-out infinite,tt-fadein 1s cubic-bezier(.2,.7,.2,1) both}
 @media(max-width:1100px){.tt-hero3d-inner{grid-template-columns:1fr;min-height:0;padding:70px 0 40px}.tt-hero3d-copy h1{font-size:clamp(40px,8vw,60px)}}
 @media(max-width:760px){.tt-hero3d .ns-actions{flex-wrap:wrap}.tt-hero3d .ns-btn{padding:14px 20px}}
+.tt-trust{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.tt-trust li{font-size:13.5px;font-weight:600;color:#d6d0c6;display:flex;align-items:center;gap:8px}
+.tt-trust li:before{content:"";width:16px;height:16px;border-radius:50%;background:#a47843 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.5l2.2 2.2 4.8-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+.tt-glass img[src*="management-system"],.tt-s-card img[src*="hospital-management"]{object-position:30% center}
