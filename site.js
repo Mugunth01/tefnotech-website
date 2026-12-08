@@ -1,25 +1,31 @@
 (function(){
   const menu=document.querySelector('.ns-menu'), nav=document.querySelector('.ns-header nav');
-  if(menu) menu.addEventListener('click',()=>nav.classList.toggle('open'));
-  document.querySelectorAll('.ns-header nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  if(menu) menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  document.querySelectorAll('.ns-header nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');}}));
 })();
 
 (function(){
-  const form=document.getElementById('contactForm'); if(!form) return;
-  const status=document.getElementById('formStatus'), btn=form.querySelector('button');
-  const fail='Your message could not be sent. Please email contact@tefnotech.com or WhatsApp +91 93604 71562.';
-  form.addEventListener('submit',async e=>{
+  const form=document.getElementById('enquiry'); if(!form) return;
+  const pre=new URLSearchParams(location.search).get('service');
+  if(pre){const box=form.querySelector('input[data-key="'+pre.replace(/[^a-z]/g,'')+'"]'); if(box){box.checked=true; setTimeout(()=>form.querySelector('input[name=name]').focus({preventScroll:true}),400);}}
+  const status=document.getElementById('formStatus');
+  const WA='919360471562';
+  form.addEventListener('submit',e=>{
     e.preventDefault();
-    if(!form.checkValidity()){form.reportValidity();return;}
-    btn.disabled=true; btn.textContent='Sending...'; status.className='tt-form-status'; status.textContent='';
-    const ctrl=new AbortController(), timer=setTimeout(()=>ctrl.abort(),15000);
-    try{
-      const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString(),signal:ctrl.signal});
-      if(!res.ok) throw new Error('HTTP '+res.status);
-      form.reset(); status.classList.add('ok'); status.textContent='Thank you. Your message has been sent and we will get back to you soon.';
-    }catch(err){
-      status.classList.add('err'); status.textContent=fail;
-    }finally{clearTimeout(timer); btn.disabled=false; btn.textContent='Send message';}
+    status.className='tt-form-status'; status.textContent='';
+    form.querySelectorAll('[data-req]').forEach(f=>f.classList.remove('is-missing'));
+    const fd=new FormData(form), name=(fd.get('name')||'').trim(), phone=(fd.get('phone')||'').trim();
+    const services=fd.getAll('service'), size=fd.get('size');
+    const missing=[];
+    if(!name) missing.push('your name');
+    if(!services.length){missing.push('a service');form.querySelector('[data-req=service]').classList.add('is-missing');}
+    if(!size){missing.push('a project size');form.querySelector('[data-req=size]').classList.add('is-missing');}
+    if(phone.replace(/\D/g,'').length<10) missing.push('a valid WhatsApp number');
+    if(missing.length){status.classList.add('err');status.textContent='Please add '+missing.join(', ')+'.';const first=!name?form.querySelector('input[name=name]'):!services.length?form.querySelector('[data-req=service] input'):!size?form.querySelector('[data-req=size] input'):form.querySelector('input[name=phone]');first.focus();return;}
+    const text='Hi TEFNO Tech, I am '+name+'.\nI am interested in: '+services.join(', ')+'.\nProject size: '+size+'.\nMy WhatsApp: '+phone;
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');
+    try{fetch('/',{method:'POST',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fd).toString()}).catch(()=>{});}catch(_){}
+    status.classList.add('ok'); status.textContent='WhatsApp is open with your enquiry. Tap send there and we will reply soon.';
   });
 })();
 
