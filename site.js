@@ -69,6 +69,8 @@
 })();
 
 (function(){
+  const AUTO=['.ns-heading','.ns-feature-grid > *','.ns-map-showcase','.ns-parking','.ns-phone-demo-copy','.ns-mobile-slider','.ns-dashboard','.ns-real-industry > *','.ns-price-card','.ns-faq-section details','.tt-problem > *','.tt-grid > *','.tt-values li','.tt-steps li','.tt-product > *','.tt-industries li','.ns-final-cta .ns-container > *','.tt-intro-grid > div:first-child'];
+  document.querySelectorAll(AUTO.join(',')).forEach(e=>{if(!e.hasAttribute('data-reveal')&&!(e.parentElement&&e.parentElement.closest('[data-reveal]'))&&!e.closest('.tt-hero-l,.tt-svc-hero2,.tt-ns-hero'))e.setAttribute('data-reveal','');});
   const els=document.querySelectorAll('[data-reveal]');
   if(!els.length||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   document.documentElement.classList.add('tt-js');

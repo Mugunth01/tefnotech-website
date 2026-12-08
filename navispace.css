@@ -721,3 +721,66 @@ a.tt-value:hover{border-color:#d9c7ac}
 @media(max-width:760px){.tt-hero-l:before{background:linear-gradient(180deg,rgba(241,238,233,.95) 0%,rgba(241,238,233,.85) 50%,rgba(241,238,233,0) 70%)}.tt-plate span{font-size:15px}}
 .ns-btn{white-space:nowrap}
 @media(max-width:760px){.tt-layers-scene{width:230px}.tt-layers{height:400px}}
+/* v12: review fixes */
+.ns-kicker{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:700!important;color:#a47843!important}
+.ns-heading.light .ns-kicker,.tt-card-navy .ns-kicker{color:#d9b47f!important}
+/* light stats strip */
+.tt-stats{background:#fbfaf7;border-top:1px solid #e8e2d8;border-bottom:1px solid #e8e2d8}
+.tt-stats-grid div{border-left:1px solid #e8e2d8}
+.tt-stats strong{color:#a47843}.tt-stats span{color:#4d5c5d}
+/* readable body copy */
+.tt-value p,.tt-values span,.tt-steps p,.ns-feature-grid p{font-size:15px!important;line-height:1.65}
+/* NaviSpace: non-sequential numbers become a quiet accent */
+.ns-feature-mark{font-size:0!important;width:28px!important;height:3px!important;min-height:0!important;padding:0!important;border-radius:2px!important;background:#a47843!important;margin-bottom:16px!important}
+/* NaviSpace light hero */
+.tt-ns-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 50%,rgba(240,178,122,.30),transparent 55%),linear-gradient(160deg,#f7f5f1,#ebe6de);color:#1d2b2c}
+.tt-ns-hero-inner{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;min-height:min(760px,calc(100vh - 72px));padding:80px 0}
+.tt-ns-hero-copy>*{animation:tt-fadein 1s cubic-bezier(.2,.7,.2,1) both}
+.tt-ns-hero-copy>*:nth-child(2){animation-delay:.1s}.tt-ns-hero-copy>*:nth-child(3){animation-delay:.2s}.tt-ns-hero-copy>*:nth-child(4){animation-delay:.3s}
+.tt-ns-hero h1{font-family:"Cinzel",Georgia,serif;font-weight:700;font-size:clamp(40px,4.6vw,68px);line-height:1.05;margin:0 0 22px;color:#1d2b2c}
+.tt-ns-hero-copy>p{font-size:18px;line-height:1.75;color:#4d5c5d;margin:0 0 32px;max-width:560px}
+.tt-ns-hero .ns-btn{padding:16px 26px;font-size:15px}
+.tt-ns-hero .ns-hero-points{display:grid;grid-template-columns:repeat(4,auto);gap:22px;margin-top:38px;justify-content:start}
+.tt-ns-hero .ns-hero-points span{border-left:2px solid #a47843;padding-left:12px;color:#1d2b2c;font-size:13px}
+.tt-ns-hero .ns-hero-points b{display:block;font-size:14px;color:#1d2b2c}.tt-ns-hero .ns-hero-points small{color:#6b7b7c;font-size:12px}
+.tt-ns-hero-vis{position:relative;perspective:1600px;height:520px;animation:tt-stage-in 1.4s .15s cubic-bezier(.2,.7,.2,1) both}
+.tt-ns-card{position:absolute;inset:6% 2% 6% 4%;border-radius:26px;overflow:hidden;transform:rotateX(14deg) rotateY(-18deg) rotateZ(2deg);box-shadow:0 60px 90px -30px rgba(70,50,25,.45),0 0 0 8px rgba(255,255,255,.7);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tt-ns-card img{width:100%;height:100%;object-fit:cover}
+.tt-ns-chip{position:absolute;display:flex;align-items:center;gap:9px;background:#fff;color:#1d2b2c;font-size:14px;font-weight:700;padding:12px 16px;border-radius:14px;box-shadow:0 24px 50px -18px rgba(40,30,15,.45);animation:tt-float 7s ease-in-out infinite}
+.tt-ns-chip i{width:10px;height:10px;border-radius:50%;background:#ff6f59}.tt-ns-chip i.b{background:#2b9bff}
+.tt-ns-chip.c1{left:-2%;top:12%}.tt-ns-chip.c2{right:0;bottom:10%;animation-delay:-3s}
+/* About: round animated emblem */
+.tt-emblem{position:relative;width:min(400px,72vw);aspect-ratio:1;margin-left:auto;display:grid;place-items:center;animation:tt-emblem-in 1.6s cubic-bezier(.2,.7,.2,1) both}
+.tt-emblem img{position:relative;z-index:2;width:70%;height:70%;object-fit:cover;border-radius:50%;box-shadow:0 30px 60px -20px rgba(70,50,25,.5),0 0 0 8px #fff;animation:tt-emblem-float 7s ease-in-out infinite}
+.tt-emblem-ring{position:absolute;inset:6%;border-radius:50%;background:conic-gradient(from 0deg,#a47843,#f0d2a6,#a47843 40%,transparent 41% 60%,#d9b47f 61%,#a47843);-webkit-mask:radial-gradient(circle,transparent 63%,#000 64% 66%,transparent 67%);mask:radial-gradient(circle,transparent 63%,#000 64% 66%,transparent 67%);animation:tt-spin 14s linear infinite}
+.tt-emblem-orbit{position:absolute;inset:0;border-radius:50%;border:1.5px dashed rgba(164,120,67,.45);animation:tt-spin 40s linear infinite reverse}
+.tt-emblem-orbit:after{content:"";position:absolute;top:50%;left:-7px;width:13px;height:13px;border-radius:50%;background:#a47843;box-shadow:0 0 0 5px rgba(164,120,67,.18)}
+.tt-emblem-shine{position:absolute;z-index:3;width:70%;height:70%;border-radius:50%;overflow:hidden;pointer-events:none}
+.tt-emblem-shine:before{content:"";position:absolute;top:-20%;bottom:-20%;width:30%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:tt-shine 6s 1.6s ease-in-out infinite}
+@keyframes tt-spin{to{transform:rotate(360deg)}}
+@keyframes tt-emblem-float{50%{transform:translateY(-10px)}}
+@keyframes tt-shine{0%{left:-60%}35%,100%{left:140%}}
+@keyframes tt-emblem-in{from{opacity:0;transform:rotateY(-90deg) scale(.85)}to{opacity:1;transform:none}}
+.tt-intro-mark{perspective:1200px}
+/* Services: calmer, sharper pillar text */
+.tt-pillar>div>p,.tt-sol-head p:not(.tt-label),.tt-support p{color:#5b6b6c;font-size:16.5px;line-height:1.75}
+.tt-pillar>div>h3{font-size:13.5px;font-weight:800;color:#a47843;margin:34px 0 12px}
+.tt-pillar .tt-caps,.tt-sol-head .tt-caps,.tt-support .tt-caps{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.tt-pillar .tt-caps li,.tt-sol-head .tt-caps li,.tt-support .tt-caps li{position:relative;background:none;border:0;border-bottom:1px solid #e8e2d8;border-radius:0;padding:12px 0 12px 30px;font-size:15px;font-weight:600;color:#2b3a3b}
+.tt-pillar .tt-caps li:before,.tt-sol-head .tt-caps li:before,.tt-support .tt-caps li:before{content:"";position:absolute;left:0;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:rgba(164,120,67,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.5l2.2 2.2 4.8-5' fill='none' stroke='%23a47843' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.tt-pillar .tt-faq{display:grid;gap:8px}
+.tt-pillar .tt-faq details{border:0!important;background:#fff;border-radius:14px;padding:0;box-shadow:0 1px 0 #ebe5dc,0 10px 24px -20px rgba(29,43,44,.35)}
+.ns-section:not(.ns-section-soft) .tt-pillar .tt-faq details{background:#faf8f4}
+.tt-pillar .tt-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 18px;font-size:15.5px;font-weight:700;color:#1d2b2c}
+.tt-pillar .tt-faq summary::-webkit-details-marker{display:none}
+.tt-pillar .tt-faq summary:after{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:#f1ebe2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 4v8M4 8h8' stroke='%23a47843' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s}
+.tt-pillar .tt-faq details[open] summary:after{transform:rotate(45deg)}
+.tt-pillar .tt-faq details p{margin:0!important;padding:0 18px 16px;color:#5b6b6c;font-size:15px;line-height:1.7}
+.tt-pillar-get h3{font-size:13.5px!important;color:#a47843!important;font-weight:800}
+.tt-pillar-get .tt-service-list li{font-size:15px;font-weight:600}
+@media(max-width:1100px){.tt-ns-hero-inner{grid-template-columns:1fr;min-height:0}.tt-ns-hero-vis{height:420px;max-width:640px;width:100%;margin:0 auto}}
+@media(max-width:760px){.tt-ns-hero .ns-hero-points{grid-template-columns:1fr 1fr}.tt-ns-hero-vis{height:300px}.tt-pillar .tt-caps,.tt-sol-head .tt-caps,.tt-support .tt-caps{grid-template-columns:1fr}.tt-emblem{margin:20px auto 0}}
+@media(prefers-reduced-motion:reduce){.tt-emblem,.tt-emblem *,.tt-emblem *:before,.tt-ns-chip,.tt-ns-hero-vis,.tt-ns-hero-copy>*{animation:none!important}}
+.ns-map-copy .ns-number{font-size:0!important;width:28px!important;height:3px!important;padding:0!important;border-radius:2px!important;background:#a47843!important;margin-bottom:18px!important;display:block!important}
+.tt-intro-mark .tt-emblem img{width:70%!important;height:70%!important;max-width:none!important;border-radius:50%!important;object-fit:cover;transform-origin:center;background:#f4efe6;padding:0!important}
+.tt-intro-mark .tt-emblem{box-shadow:none;background:none}
