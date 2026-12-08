@@ -55,3 +55,17 @@
  tabs.forEach((b,i)=>b.addEventListener('click',()=>{show(i);restart()})); dots.forEach((b,i)=>b.addEventListener('click',()=>{show(i);restart()}));
  show(0); restart();
 })();
+
+(function(){
+  const els=document.querySelectorAll('[data-reveal]');
+  if(!els.length||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('tt-js');
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    const sibs=[...e.target.parentElement.children].filter(c=>c.hasAttribute('data-reveal'));
+    e.target.style.transitionDelay=(Math.max(0,sibs.indexOf(e.target))*90)+'ms';
+    e.target.classList.add('is-in'); io.unobserve(e.target);
+    setTimeout(()=>{e.target.style.transitionDelay='';},1200);
+  }),{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  els.forEach(el=>io.observe(el));
+})();
