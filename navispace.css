@@ -596,3 +596,5 @@ a.tt-value:hover{border-color:#d9c7ac}
 .tt-hero3d-copy h1{font-size:clamp(40px,4.3vw,64px)}
 .tt-s-card.s1 .tt-s-tag{top:12px;bottom:auto}
 .tt-stage{height:500px}
+.tt-form2>label{grid-template-columns:auto 1fr;align-items:center;column-gap:0;row-gap:10px}
+.tt-form2>label>input{grid-column:1/-1}
