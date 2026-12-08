@@ -592,3 +592,7 @@ a.tt-value:hover{border-color:#d9c7ac}
 @media(max-width:760px){.ns-container{width:min(100% - 32px,620px)}.tt-hero3d-copy h1{font-size:40px}.tt-hero3d-copy p{font-size:16px}.tt-stage{height:300px}.tt-s-chip{font-size:11px;padding:7px 10px}.tt-form2{padding:24px}.tt-contact2-side{padding:24px}.tt-contact2,.tt-contact2-page{padding:70px 0}.tt-contact2-page{background:linear-gradient(180deg,#121a1b 0,#182425 330px,var(--soft) 330px)}}
 @media(max-width:520px){.tt-chips-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.tt-s-card,.tt-s-chip,.tt-stage,.tt-hero3d-bg img,.tt-hero3d-copy>*{animation:none!important}}
+.tt-hero3d-inner{grid-template-columns:1.05fr 1fr}
+.tt-hero3d-copy h1{font-size:clamp(40px,4.3vw,64px)}
+.tt-s-card.s1 .tt-s-tag{top:12px;bottom:auto}
+.tt-stage{height:500px}
