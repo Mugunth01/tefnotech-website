@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="navispace.css?v=7">
+<link rel="stylesheet" href="navispace.css?v=8">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://tefnotech.com/#organization", "name": "TEFNO Tech", "url": "https://tefnotech.com/", "logo": "https://tefnotech.com/favicon-192.png", "email": "contact@tefnotech.com", "telephone": "+91-9360471562", "description": "Technology solutions studio building custom software, AI-enabled workflows and data systems for businesses, with NaviSpace as its flagship indoor navigation product.", "sameAs": ["https://www.linkedin.com/company/tefnotech"]}, {"@type": "WebSite", "@id": "https://tefnotech.com/#website", "url": "https://tefnotech.com/", "name": "TEFNO Tech", "publisher": {"@id": "https://tefnotech.com/#organization"}}]}</script>
 </head>
 <body class="ns-page">
@@ -40,14 +40,22 @@
 
 <main id="main">
 
-<section class="ns-hero tt-hero">
-  <div class="ns-hero-art"><img fetchpriority="high" src="https://images.unsplash.com/photo-1787165574896-adae5bec834b?auto=format&fit=crop&w=1800&h=1200&q=75" alt="Modern office building lit up at dusk" width="1800" height="1200"></div>
-  <div class="ns-hero-overlay"></div>
-  <div class="ns-container ns-hero-inner">
-    <div class="ns-hero-copy">
-            <h1>Technology built around the way your business works.</h1>
+<section class="tt-hero3d">
+  <div class="tt-hero3d-bg"><img src="https://images.unsplash.com/photo-1709377195538-5522ed0f9e10?auto=format&fit=crop&w=2000&h=1200&q=75" alt="" width="2000" height="1200" fetchpriority="high"></div>
+  <div class="ns-container tt-hero3d-inner">
+    <div class="tt-hero3d-copy">
+      <h1>Technology built around the way your business works.</h1>
       <p>Indoor navigation for large venues, management systems for hospitals, clinics and restaurants, and custom software, AI and data for growing businesses.</p>
-      <div class="ns-actions"><a class="ns-btn ns-btn-primary" href="contact.html">Discuss a project</a><a class="ns-btn ns-btn-ghost" href="#services">Explore services</a></div>
+      <div class="ns-actions"><a class="ns-btn ns-btn-primary" href="contact.html#enquiry">Discuss a project</a><a class="ns-btn ns-btn-ghost" href="#services">Explore solutions</a></div>
+    </div>
+    <div class="tt-stage" aria-hidden="true">
+      <div class="tt-stage-inner">
+        <div class="tt-s-card s1"><img src="navispace-assets/navispace-topview-3d.jpg" alt="" width="1672" height="941"><span class="tt-s-tag">NaviSpace</span></div>
+        <div class="tt-s-card s2"><img src="https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&w=700&h=460&q=75" alt="" width="700" height="460"><span class="tt-s-tag">Hospital &amp; clinic</span></div>
+        <div class="tt-s-card s3"><img src="https://images.unsplash.com/photo-1777679883845-6e1b732e2063?auto=format&fit=crop&w=700&h=460&q=75" alt="" width="700" height="460"><span class="tt-s-tag">Restaurant</span></div>
+        <div class="tt-s-chip c1"><i></i>Token 14 is next</div>
+        <div class="tt-s-chip c2"><i class="g"></i>Table 7 order sent</div>
+      </div>
     </div>
   </div>
 </section>
@@ -68,23 +76,23 @@
       <p>Three ready-to-use solutions, set up for your venue or business and supported after launch.</p>
     </div>
     <div class="tt-svc-grid tt-svc-grid-3">
-      <article class="tt-svc tt-svc-photo" data-reveal>
+      <article class="tt-svc tt-svc-photo" data-reveal data-tilt>
         <div class="tt-svc-art"><img src="navispace-assets/navispace-topview-3d.jpg" alt="3D indoor map of a venue with a highlighted route" width="900" height="600" loading="lazy"><span class="tt-svc-tag">Our product</span></div>
         <div class="tt-svc-body"><h3>NaviSpace Indoor Navigation</h3><p>QR-based indoor navigation and smart parking recovery for malls, hospitals, campuses and large venues.</p><ul class="tt-service-list"><li>Multi-floor 3D routes</li><li>Smart parking recovery</li><li>Venue analytics</li></ul>
           <div class="tt-card-actions"><a class="tt-demo-link" href="contact.html?service=navispace#enquiry">Book a demo</a><a class="tt-svc-link" href="navispace.html">Explore the product</a></div></div>
       </article>
-      <article class="tt-svc tt-svc-photo" data-reveal>
-        <div class="tt-svc-art"><img src="https://images.unsplash.com/photo-1758691463203-cce9d415b2b5?auto=format&fit=crop&w=900&h=600&q=75" alt="Two doctors reviewing patient information on a tablet" width="900" height="600" loading="lazy"></div>
+      <article class="tt-svc tt-svc-photo" data-reveal data-tilt>
+        <div class="tt-svc-art"><img src="https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&w=900&h=600&q=75" alt="Doctor reviewing scans on a tablet with a patient" width="900" height="600" loading="lazy"></div>
         <div class="tt-svc-body"><h3>Hospital &amp; Clinic Management System</h3><p>Appointments, patient tracking, billing, WhatsApp reminders and reports in one system.</p><ul class="tt-service-list"><li>Appointments &amp; OPD queue</li><li>Patient records &amp; billing</li><li>WhatsApp reminders &amp; reports</li></ul>
           <div class="tt-card-actions"><a class="tt-demo-link" href="contact.html?service=clinic#enquiry">Book a demo</a><a class="tt-svc-link" href="services.html#clinic">How it works</a></div></div>
       </article>
-      <article class="tt-svc tt-svc-photo" data-reveal>
+      <article class="tt-svc tt-svc-photo" data-reveal data-tilt>
         <div class="tt-svc-art"><img src="https://images.unsplash.com/photo-1777679883845-6e1b732e2063?auto=format&fit=crop&w=900&h=600&q=75" alt="Waiter taking an order on a tablet at a restaurant table" width="900" height="600" loading="lazy"></div>
         <div class="tt-svc-body"><h3>Restaurant Management System</h3><p>Table QR ordering, kitchen display, counter kiosk and billing on one system.</p><ul class="tt-service-list"><li>Table QR ordering</li><li>Kitchen display &amp; kiosk board</li><li>Billing &amp; sales reports</li></ul>
           <div class="tt-card-actions"><a class="tt-demo-link" href="contact.html?service=restaurant#enquiry">Book a demo</a><a class="tt-svc-link" href="services.html#restaurant">How it works</a></div></div>
       </article>
     </div>
-    <div class="tt-more-cta" data-reveal><p>Also: websites with SEO &amp; digital marketing, custom software &amp; mobile apps, AI &amp; automation, and data &amp; analytics.</p><a class="ns-btn tt-btn-dark" href="services.html">View more services</a></div>
+    <div class="tt-more-cta" data-reveal><a class="ns-btn tt-btn-dark tt-btn-lg" href="services.html">View more services</a></div>
   </div>
 </section>
 
@@ -132,37 +140,44 @@
   </div>
 </section>
 
-<section class="ns-section tt-contact" id="contact">
-  <div class="ns-container tt-contact-grid">
-    <div class="tt-contact-info">
-            <h2 class="tt-section-title">Let's talk about your project.</h2>
-      <p>Pick what you need and tap send. Your enquiry opens in WhatsApp, ready to send. Or reach us directly:</p>
-      <ul class="tt-direct">
-        <li><a href="https://wa.me/919360471562" target="_blank" rel="noopener"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6.9-.6h.5l.9 2-.6.8c.5 1 1.3 1.8 2.3 2.3l.8-.6 2 .9v.5c0 .3-.1.7-.6.9-1.8.8-6.4-3.8-5.6-5.6"/></svg></span><span><small>WhatsApp</small>+91 93604 71562</span></a></li>
-        <li><a href="tel:+919360471562"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><span><small>Phone</small>+91 93604 71562</span></a></li>
-        <li><a href="mailto:contact@tefnotech.com"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small>contact@tefnotech.com</span></a></li>
-      </ul>
+<section class="tt-contact2" id="contact">
+  <div class="ns-container">
+    <div class="tt-contact2-head" data-reveal>
+      <h2>Let's talk about your project.</h2>
+      <p>Tell us what you need in under a minute. Your enquiry opens in WhatsApp, ready to send.</p>
     </div>
-
-    <!-- Netlify Forms: submissions appear in Netlify > Forms > "contact".
-         Email alerts: Netlify > Forms > Form notifications > Add notification > Email. -->
-    <form class="tt-form tt-qform" id="enquiry" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <div class="tt-contact2-grid">
+      <form class="tt-form tt-qform tt-form2" data-reveal id="enquiry" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="contact">
       <input type="hidden" name="subject" value="New enquiry from tefnotech.com">
       <p class="tt-honey"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <label>Your name<input name="name" autocomplete="name" required placeholder="Full name…"></label>
-      <fieldset class="tt-chips" data-req="service"><legend>What do you need? <small>(choose one or more)</small></legend>
+      <label><span class="tt-q">1</span>Your name<input name="name" autocomplete="name" required placeholder="Full name…"></label>
+      <fieldset class="tt-chips tt-chips-grid" data-req="service"><legend><span class="tt-q">2</span>What do you need? <small>(choose one or more)</small></legend>
         <label><input type="checkbox" name="service" value="NaviSpace indoor navigation" data-key="navispace"><span>NaviSpace indoor navigation</span></label><label><input type="checkbox" name="service" value="Hospital &amp; clinic system" data-key="clinic"><span>Hospital &amp; clinic system</span></label><label><input type="checkbox" name="service" value="Restaurant system" data-key="restaurant"><span>Restaurant system</span></label><label><input type="checkbox" name="service" value="Website, SEO &amp; marketing" data-key="web"><span>Website, SEO &amp; marketing</span></label><label><input type="checkbox" name="service" value="Software &amp; mobile apps" data-key="software"><span>Software &amp; mobile apps</span></label><label><input type="checkbox" name="service" value="AI &amp; automation" data-key="ai"><span>AI &amp; automation</span></label><label><input type="checkbox" name="service" value="Data &amp; analytics" data-key="data"><span>Data &amp; analytics</span></label><label><input type="checkbox" name="service" value="Others" data-key="other"><span>Others</span></label>
       </fieldset>
-      <fieldset class="tt-chips tt-chips-size" data-req="size"><legend>Project size</legend>
+      <fieldset class="tt-chips tt-chips-size" data-req="size"><legend><span class="tt-q">3</span>Project size</legend>
         <label><input type="radio" name="size" value="Small"><span><b>Small</b><small>Website or single tool</small></span></label>
         <label><input type="radio" name="size" value="Medium"><span><b>Medium</b><small>App or full setup</small></span></label>
         <label><input type="radio" name="size" value="Large"><span><b>Large</b><small>Multi-system project</small></span></label>
       </fieldset>
-      <label>WhatsApp number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98765 43210"></label>
+      <label><span class="tt-q">4</span>Your WhatsApp number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98765 43210"></label>
       <button class="ns-btn tt-btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6.9-.6h.5l.9 2-.6.8c.5 1 1.3 1.8 2.3 2.3l.8-.6 2 .9v.5c0 .3-.1.7-.6.9-1.8.8-6.4-3.8-5.6-5.6"/></svg>Send on WhatsApp</button>
       <p class="tt-form-status" id="formStatus" role="status" aria-live="polite"></p>
     </form>
+      <aside class="tt-contact2-side" data-reveal>
+        <h3>What happens next</h3>
+        <ol class="tt-next">
+          <li><b>We reply on WhatsApp</b><span>Usually within one working day.</span></li>
+          <li><b>A free discovery call</b><span>We understand your goals and how you work today.</span></li>
+          <li><b>A plan and fixed quote</b><span>Scope, timeline and costs in writing before work starts.</span></li>
+        </ol>
+        <div class="tt-reach">
+          <a href="https://wa.me/919360471562" target="_blank" rel="noopener"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6.9-.6h.5l.9 2-.6.8c.5 1 1.3 1.8 2.3 2.3l.8-.6 2 .9v.5c0 .3-.1.7-.6.9-1.8.8-6.4-3.8-5.6-5.6"/></svg></span><span><small>WhatsApp</small>+91 93604 71562</span></a>
+          <a href="tel:+919360471562"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><span><small>Call</small>+91 93604 71562</span></a>
+          <a href="mailto:contact@tefnotech.com"><span class="tt-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small>contact@tefnotech.com</span></a>
+        </div>
+      </aside>
+    </div>
   </div>
 </section>
 </main>
@@ -197,6 +212,6 @@
 </footer>
 
 <a class="tt-wa-float" href="https://wa.me/919360471562" target="_blank" rel="noopener" aria-label="Chat with TEFNO Tech on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6.9-.6h.5l.9 2-.6.8c.5 1 1.3 1.8 2.3 2.3l.8-.6 2 .9v.5c0 .3-.1.7-.6.9-1.8.8-6.4-3.8-5.6-5.6"/></svg><span>WhatsApp</span></a>
-<script src="site.js?v=7" defer></script>
+<script src="site.js?v=8" defer></script>
 </body>
 </html>

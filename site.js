@@ -69,3 +69,25 @@
   }),{rootMargin:'0px 0px -8% 0px',threshold:.12});
   els.forEach(el=>io.observe(el));
 })();
+
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(pointer: fine)').matches) return;
+  document.querySelectorAll('[data-tilt]').forEach(card=>{
+    card.addEventListener('pointermove',e=>{
+      if(!card.classList.contains('is-in')&&card.hasAttribute('data-reveal')) return;
+      const r=card.getBoundingClientRect(), x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
+      card.classList.add('is-tilting');
+      card.style.transform='perspective(1000px) rotateX('+((.5-y)*8).toFixed(2)+'deg) rotateY('+((x-.5)*10).toFixed(2)+'deg) translateY(-6px)';
+      card.style.setProperty('--gx',(x*100)+'%'); card.style.setProperty('--gy',(y*100)+'%');
+    });
+    card.addEventListener('pointerleave',()=>{card.classList.remove('is-tilting');card.style.transform='';});
+  });
+  const hero=document.querySelector('.tt-hero3d'), stage=document.querySelector('.tt-stage-inner');
+  if(hero&&stage){
+    hero.addEventListener('pointermove',e=>{
+      const r=hero.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      stage.style.transform='rotateX('+(14-y*8).toFixed(2)+'deg) rotateY('+(-22+x*12).toFixed(2)+'deg) rotateZ(3deg)';
+    });
+    hero.addEventListener('pointerleave',()=>{stage.style.transform='';});
+  }
+})();
